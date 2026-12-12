@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://github.com/mohammedmouffok">
     <img src="./assets/hero.svg" alt="Mohamed Mouffok — Now Streaming" width="854" />
   </a>
 </div>
@@ -17,9 +17,9 @@
       <code>Subtitles:</code> React · Next.js · Cloud DBs
     </p>
     <p>
-      <a href="https://github.com/YOUR_USERNAME?tab=repositories"><strong>▶ Browse All Episodes (16 Repos)</strong></a> ·
-      <a href="https://github.com/YOUR_USERNAME?tab=stars"><strong>★ Watchlist (1 Star)</strong></a> ·
-      <a href="https://github.com/YOUR_USERNAME"><strong>+ Follow Series</strong></a>
+      <a href="https://github.com/mohammedmouffok?tab=repositories"><strong>▶ Browse All Episodes (16 Repos)</strong></a> ·
+      <a href="https://github.com/mohammedmouffok?tab=stars"><strong>★ Watchlist (1 Star)</strong></a> ·
+      <a href="https://github.com/mohammedmouffok"><strong>+ Follow Series</strong></a>
     </p>
   </details>
 </div>
@@ -40,7 +40,7 @@
 
 | Episode | Title | Logline | Stars |
 | :--- | :--- | :--- | ---: |
-| S1:E1 | [git-repo-fetch](https://github.com/YOUR_USERNAME/git-repo-fetch) | — | 0 |
+| S1:E1 | [git-repo-fetch](https://github.com/mohammedmouffok/git-repo-fetch) | — | 0 |
 
 ## Cast
 
