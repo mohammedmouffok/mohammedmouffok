@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="242" viewBox="0 0 854 242" role="img" aria-label="Continue building - most recently updated">
+  <defs>
+      <linearGradient id="grad-cb1" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#4D291A"/>
+        <stop offset="100%" stop-color="#1C100B"/>
+      </linearGradient>
+      <linearGradient id="shade-cb1" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="35%" stop-color="#090806" stop-opacity="0"/>
+        <stop offset="100%" stop-color="#090806" stop-opacity="0.62"/>
+      </linearGradient>
+      <clipPath id="clip-cb1">
+        <rect x="0" y="0" width="192" height="108" rx="8" ry="8"/>
+      </clipPath>
+      <linearGradient id="grad-cb2" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#44332C"/>
+        <stop offset="100%" stop-color="#191311"/>
+      </linearGradient>
+      <linearGradient id="shade-cb2" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="35%" stop-color="#090806" stop-opacity="0"/>
+        <stop offset="100%" stop-color="#090806" stop-opacity="0.62"/>
+      </linearGradient>
+      <clipPath id="clip-cb2">
+        <rect x="0" y="0" width="192" height="108" rx="8" ry="8"/>
+      </clipPath>
+      <linearGradient id="grad-cb3" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#2C3137"/>
+        <stop offset="100%" stop-color="#14171A"/>
+      </linearGradient>
+      <linearGradient id="shade-cb3" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="35%" stop-color="#090806" stop-opacity="0"/>
+        <stop offset="100%" stop-color="#090806" stop-opacity="0.62"/>
+      </linearGradient>
+      <clipPath id="clip-cb3">
+        <rect x="0" y="0" width="192" height="108" rx="8" ry="8"/>
+      </clipPath>
+      <linearGradient id="grad-cb4" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#353438"/>
+        <stop offset="100%" stop-color="#161618"/>
+      </linearGradient>
+      <linearGradient id="shade-cb4" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="35%" stop-color="#090806" stop-opacity="0"/>
+        <stop offset="100%" stop-color="#090806" stop-opacity="0.62"/>
+      </linearGradient>
+      <clipPath id="clip-cb4">
+        <rect x="0" y="0" width="192" height="108" rx="8" ry="8"/>
+      </clipPath></defs>
+  <rect x="0.5" y="0.5" width="853" height="241" rx="16" ry="16" fill="#090806" stroke="#241F1C" stroke-width="1"/>
+  <text x="28" y="36" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+    <tspan fill="#FFFFFF" font-size="17" font-weight="700">Continue building</tspan>
+    <tspan dx="6" fill="#8E8680" font-size="13" font-weight="400">most recently updated</tspan>
+  </text>
+  
+      <g transform="translate(28, 56)">
+        
+      <g clip-path="url(#clip-cb1)">
+        <rect x="0" y="0" width="192" height="108" fill="url(#grad-cb1)"/>
+        
+      <circle cx="152" cy="54" r="56" fill="#8B4D35" fill-opacity="0.22"/>
+      <circle cx="156" cy="54" r="36" fill="#8B4D35" fill-opacity="0.28"/>
+        <rect x="0" y="0" width="192" height="108" fill="url(#shade-cb1)"/>
+        <text x="14" y="78" fill="#FFFFFF" font-family="'Impact', 'Haettenschweiler', 'Arial Narrow Bold', sans-serif" font-size="20" font-weight="900" letter-spacing="0.3">AI EDUCATION</text>
+       <text x="14" y="97" fill="#FFFFFF" font-family="'Impact', 'Haettenschweiler', 'Arial Narrow Bold', sans-serif" font-size="20" font-weight="900" letter-spacing="0.3">ASSISTANT</text>
+        
+      </g>
+      <rect x="0.5" y="0.5" width="191" height="107" rx="8" ry="8" fill="none" stroke="#2D2825" stroke-width="0.75"/>
+        <rect x="0" y="118" width="192" height="3" rx="1.5" fill="#25201D"/>
+        <rect x="0" y="118" width="176" height="3" rx="1.5" fill="#E8743B"/>
+        <text x="0" y="140" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5">
+          <tspan fill="#FFFFFF" font-weight="700">S1:E1</tspan>
+          <tspan fill="#8E8680"> &#183; updated 7 days ago</tspan>
+        </text>
+        <text x="0" y="159" fill="#78706A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11">No description yet</text>
+      </g>
+      <g transform="translate(230, 56)">
+        
+      <g clip-path="url(#clip-cb2)">
+        <rect x="0" y="0" width="192" height="108" fill="url(#grad-cb2)"/>
+        
+      <circle cx="166" cy="54" r="24" fill="none" stroke="#B2968B" stroke-width="1.5" stroke-opacity="0.32"/>
+      <circle cx="166" cy="54" r="44" fill="none" stroke="#B2968B" stroke-width="1.5" stroke-opacity="0.24"/>
+      <circle cx="166" cy="54" r="64" fill="none" stroke="#B2968B" stroke-width="1.5" stroke-opacity="0.16"/>
+        <rect x="0" y="0" width="192" height="108" fill="url(#shade-cb2)"/>
+        <text x="14" y="95" fill="#FFFFFF" font-family="'Impact', 'Haettenschweiler', 'Arial Narrow Bold', sans-serif" font-size="21" font-weight="900" letter-spacing="0.3">ROEST REST</text>
+        
+      </g>
+      <rect x="0.5" y="0.5" width="191" height="107" rx="8" ry="8" fill="none" stroke="#2D2825" stroke-width="0.75"/>
+        <rect x="0" y="118" width="192" height="3" rx="1.5" fill="#25201D"/>
+        <rect x="0" y="118" width="105" height="3" rx="1.5" fill="#E8743B"/>
+        <text x="0" y="140" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5">
+          <tspan fill="#FFFFFF" font-weight="700">S1:E2</tspan>
+          <tspan fill="#8E8680"> &#183; updated 24 days ago</tspan>
+        </text>
+        <text x="0" y="159" fill="#78706A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11">No description yet</text>
+      </g>
+      <g transform="translate(432, 56)">
+        
+      <g clip-path="url(#clip-cb3)">
+        <rect x="0" y="0" width="192" height="108" fill="url(#grad-cb3)"/>
+        
+      <g transform="rotate(32 135 54)" fill="#5E646E" fill-opacity="0.22">
+        <rect x="105" y="-40" width="16" height="190"/>
+        <rect x="135" y="-40" width="22" height="190"/>
+        <rect x="171" y="-40" width="14" height="190"/>
+      </g>
+        <rect x="0" y="0" width="192" height="108" fill="url(#shade-cb3)"/>
+        <text x="14" y="78" fill="#FFFFFF" font-family="'Impact', 'Haettenschweiler', 'Arial Narrow Bold', sans-serif" font-size="20" font-weight="900" letter-spacing="0.3">ENSP</text>
+       <text x="14" y="97" fill="#FFFFFF" font-family="'Impact', 'Haettenschweiler', 'Arial Narrow Bold', sans-serif" font-size="20" font-weight="900" letter-spacing="0.3">PRACTICE</text>
+        
+      </g>
+      <rect x="0.5" y="0.5" width="191" height="107" rx="8" ry="8" fill="none" stroke="#2D2825" stroke-width="0.75"/>
+        <rect x="0" y="118" width="192" height="3" rx="1.5" fill="#25201D"/>
+        <rect x="0" y="118" width="105" height="3" rx="1.5" fill="#E8743B"/>
+        <text x="0" y="140" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5">
+          <tspan fill="#FFFFFF" font-weight="700">S1:E3</tspan>
+          <tspan fill="#8E8680"> &#183; updated 24 days ago</tspan>
+        </text>
+        <text x="0" y="159" fill="#78706A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11">No description yet</text>
+      </g>
+      <g transform="translate(634, 56)">
+        
+      <g clip-path="url(#clip-cb4)">
+        <rect x="0" y="0" width="192" height="108" fill="url(#grad-cb4)"/>
+        
+      <circle cx="152" cy="54" r="56" fill="#74737B" fill-opacity="0.22"/>
+      <circle cx="156" cy="54" r="36" fill="#74737B" fill-opacity="0.28"/>
+        <rect x="0" y="0" width="192" height="108" fill="url(#shade-cb4)"/>
+        <text x="14" y="95" fill="#FFFFFF" font-family="'Impact', 'Haettenschweiler', 'Arial Narrow Bold', sans-serif" font-size="21" font-weight="900" letter-spacing="0.3">WEATHER APP</text>
+        
+      </g>
+      <rect x="0.5" y="0.5" width="191" height="107" rx="8" ry="8" fill="none" stroke="#2D2825" stroke-width="0.75"/>
+        <rect x="0" y="118" width="192" height="3" rx="1.5" fill="#25201D"/>
+        <rect x="0" y="118" width="22" height="3" rx="1.5" fill="#E8743B"/>
+        <text x="0" y="140" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5">
+          <tspan fill="#FFFFFF" font-weight="700">S1:E4</tspan>
+          <tspan fill="#8E8680"> &#183; updated 6 mo ago</tspan>
+        </text>
+        <text x="0" y="159" fill="#78706A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11">No description yet</text>
+      </g>
+</svg>
