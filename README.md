@@ -4,56 +4,34 @@
   </a>
 </div>
 
-<div align="center">
-  <details>
-    <summary>GitHub</summary>
-    <br />
-    <p>
-      <strong>S03 · Now Streaming:</strong> Full-Stack Web &amp; Network Engineering
-    </p>
-    <p>
-      <code>Genre:</code> Web Apps · APIs · Datacom &nbsp;|&nbsp;
-      <code>Audio:</code> JS · Node · Java &nbsp;|&nbsp;
-      <code>Subtitles:</code> React · Next.js · Cloud DBs
-    </p>
-    <p>
-      <a href="https://github.com/mohammedmouffok?tab=repositories"><strong>▶ Browse All Episodes (16 Repos)</strong></a> ·
-      <a href="https://github.com/mohammedmouffok?tab=stars"><strong>★ Watchlist (1 Star)</strong></a> ·
-      <a href="https://github.com/mohammedmouffok"><strong>+ Follow Series</strong></a>
-    </p>
-  </details>
-</div>
+## Hi, I'm Mohamed
 
-<br />
+Junior web developer and aspiring network engineer building practical applications across the stack. I enjoy turning ideas into fast, accessible interfaces and learning how software communicates at every layer.
 
-<div align="center">
-  <img src="./assets/continue-building.svg" alt="Continue building — most recently updated" width="854" />
-</div>
+- **Current focus:** JavaScript, React, REST APIs, and Datacom
+- **Expanding into:** Node.js, cloud databases, Next.js, and network fundamentals
+- **GitHub:** [Browse my repositories](https://github.com/mohammedmouffok?tab=repositories)
 
-<br />
+## Featured projects
 
-<div align="center">
-  <img src="./assets/top-on-github.svg" alt="Top on GitHub — ranked by stars" width="854" />
-</div>
+| Project | Focus |
+| :--- | :--- |
+| [AI Education Assistant](https://github.com/mohammedmouffok/ai-education-assistant) | Next.js learning project |
+| [Roest Rest](https://github.com/mohammedmouffok/Roest-Rest) | Next.js web app |
+| [Weather App](https://github.com/mohammedmouffok/weather_app) | React and Vite |
+| [eNSP Practice](https://github.com/mohammedmouffok/eNSP-Practice) | Huawei eNSP labs for HCIA-Datacom |
 
-## Episodes
+## Tech stack
 
-| Episode | Title | Logline | Stars |
-| :--- | :--- | :--- | ---: |
-| S1:E1 | [git-repo-fetch](https://github.com/mohammedmouffok/git-repo-fetch) | — | 0 |
-
-## Cast
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+</p>
 
 <div align="center">
-  <img src="./assets/cast.svg" alt="Cast — JavaScript, CSS3, HTML5, React, Next.js, Node.js, Express.js, MongoDB, Supabase, Firebase, Java, Datacom" width="698" />
-</div>
-
-## Ratings
-
-| Contributions (last year) | Current streak | Longest streak | Stars | Repositories |
-| ---: | ---: | ---: | ---: | ---: |
-| 76 | 1 day | 5 days | 1 | 16 |
-
-<div align="center">
-  <img src="./assets/top-languages.svg" alt="Top languages — JavaScript 76%, CSS 15%, HTML 9%" width="854" />
+  <img src="./assets/cast.svg" alt="Technology stack" width="698" />
 </div>
