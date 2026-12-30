@@ -1,8 +1,4 @@
-<div align="center">
-  <a href="https://github.com/mohammedmouffok">
-    <img src="./assets/hero.svg" alt="Mohamed Mouffok — Now Streaming" width="854" />
-  </a>
-</div>
+
 
 ## Hi, I'm Mohamed
 
